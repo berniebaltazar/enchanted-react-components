@@ -121,10 +121,5 @@
     "dist/**/*",
     "CHANGELOG.md",
     "README.md"
-  ],
-  "exports": {
-    ".": "./dist/index.js",
-    "./dist/theme": "./dist/theme.js",
-    "./dist/*": "./dist/*"
-  }
+  ]
 }
